@@ -1,0 +1,23 @@
+# Chatbot 1 - Fixed Requirements
+# All dependencies with versions for reproducibility
+
+# ── MCP ─────────────────────────────
+fastmcp>=0.1.0
+
+# ── Transformers / Local LLM ────────
+transformers>=4.30.0
+torch>=2.0.0
+accelerate>=0.20.0
+
+# ── RAG / Embeddings ────────────────
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+numpy>=1.24.0
+
+# ── PDF parsing ─────────────────────
+pypdf>=3.0.0
+
+# NOTE: Removed langchain and langchain-openai dependencies
+# Using local LLM (Llama 3.2-1B) for routing instead
+
+python-dotenv>=1.0.0
